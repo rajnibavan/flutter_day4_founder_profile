@@ -1,16 +1,43 @@
-# flutter_day4_precties
+Founder Executive App
 
-A new Flutter project.
+A premium Flutter application designed to present a visionary founder profile with a luxury executive UI experience.
 
-## Getting Started
+This project demonstrates advanced UI styling, navigation, layout structuring, and professional presentation using Flutter.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 📱 App Preview
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+<img width="238" height="550" alt="image" src="https://github.com/user-attachments/assets/e7f53249-965a-4360-9d66-aa3a7ce8d8d0" />
+<img width="252" height="545" alt="image" src="https://github.com/user-attachments/assets/def18dc0-dc8b-4bea-a332-c9275c399a86" />
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
+<img width="257" height="540" alt="image" src="https://github.com/user-attachments/assets/52875a65-e415-470f-a5cd-42ec246cd594" />
+
+---
+
+## ✨ Key Features
+
+- 🎨 Luxury Dark Hero Screen Design
+- 🌟 Neon Glow Founder Avatar Effect
+- 🔄 Smooth Navigation Between Screens
+- 🧭 Executive Profile Page
+- 📖 RichText Styled Biography Section
+- 📊 Strategic Milestone Cards
+- 📱 Fully Scrollable Professional Layout
+
+---
+
+## 🛠 Tech Stack
+
+- Flutter
+- Dart
+- Material Design
+- Navigator (Routing)
+- RichText & TextSpan
+- Custom UI Styling
+
+---
+
+## 📂 Project Structure
+//docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
